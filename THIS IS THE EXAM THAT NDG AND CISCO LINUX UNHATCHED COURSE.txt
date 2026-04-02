@@ -1,0 +1,268 @@
+THIS IS THE EXAM THAT NDG AND CISCO TOOK ME, FOR THE FINAL ASSESMENT OF THE LINUX UNHATCHED COURSE:
+
+Question 1:  What does CLI stand for?
+
+A- Core Line Interface
+B- Core Learning Interface
+C- Command Learning Interface
+D-  Command Line Interface
+
+____________THE CORRECT ANSWER IS (D)
+
+
+Question 2: When entering a command, do arguments or options typically come first?
+
+A- Arguments
+B- Options
+
+____________THE CORRECT ANSWER IS (B)
+
+Question 3: Which command will print your current location in the filesystem?
+
+A- pd
+B- pcl
+C- cd
+D- pwd
+
+___________THE CORRECT ANSWER IS (D)
+
+Question 4: Which command will allow you to change your current directory?
+
+A- ls
+B- chdir
+C- ch
+D- cd
+
+____________THE CORRECT ANSWER IS (D)
+
+Question 5: Which of the following is not an example of a relative path?
+
+A- Documents/Work
+B- Documents
+C- /home
+D- home/sysadmin/Documents/School/Art
+
+____________THE CORRECT ANSWER IS (C)
+
+Question 6: The . (period) character is used to represent:
+A- Nothing, it doesn't have a special meaning
+B- The current directory
+C- user's home directory
+D- The directory above the current directory
+
+____________THE CORRECT ANSWER IS (B)
+
+Question 7: The ls command without options or arguments...
+
+A- prompts for a directory to list.
+B- lists the contents of the current directory.
+C- generates an error as this command.
+D- lists the contents of a user's home.
+
+____________THE CORRECT ANSWER IS (B)
+
+Question 8: The first character in a long listing ls -l indicates:
+
+A- File Size
+B- Permissions
+C- Hard Link Count
+D- File Type
+
+_____________THE CORRECT ANSWER IS (D)
+
+Question 9: Which option to the ls will sort the output by file size?
+
+A- -S
+B- -z
+C- -r
+D- -s
+
+____________THE CORRECT ANSWER IS (A)
+
+Question 10: Which of these commands will create a new shell logged in as the root user?
+
+A- su
+B- sudo
+
+_____________THE CORRECT ANSWER IS (A)
+
+Question 11: Which of the following sets has the owner permissions highlighted?
+
+A- rw- rw-r--
+B- rw-rw-r--
+C- rw-rw-r--
+D- rw-rw-r--
+
+______________THE CORRECT ANSWER IS (A)
+
+Question 12: Which of the following sets has the other permissions highlighted?
+
+A- rw-rw- r--
+B- rw-rw-r--
+C- rw-rw-r--
+D- rw-rw-r--
+
+_______________THE CORRECT ANSWER IS (A)
+
+Question 13: Which of the following permission sets indicates that others have only the read permission?
+
+A- rw-rw-r--
+B- r--r--r-x
+C- rwxrw-r-x
+D- rw-r--rwx
+
+_____________THE CORRECT ANSWER IS (A)
+
+Question 14: Which of the following commands is used to change the ownership of a file?
+
+A- chown
+B- chow
+C- chperm
+D- chmod
+
+_____________THE CORRECT ANSWER IS (A)
+
+Question 15: Changing the user owner of a file requires administrative access.
+True or False?
+
+A- True
+B- False
+
+______________THE CORRECT ANSWER IS (A)
+
+Question 16: Which of the following commands can be used to rename a file?
+
+A- cp
+B- rn
+C- mv
+D- name
+
+______________THE CORRECT ANSWER IS (C)
+
+Question 17: The mv command requires at least two arguments.
+True or False?
+
+A- True
+B- False
+
+_____________THE CORRECT ANSWER IS (A)
+
+Question 18: Which command can be used to copy a file?
+
+A- mv
+B- cy
+C- cp
+D- rm
+
+_______________THE CORRECT ANSWER IS (C)
+
+Question 19: The cp command requires at least two arguments.
+True or False?
+
+A- True
+B- False
+
+_______________THE CORRECT ANSWER IS (A)
+
+Question 20: Which option to the rm command will allow a user to delete directories?
+
+A- -l
+B- -r
+C- -a
+D- -d
+
+______________THE CORRECT ANSWER IS (B)
+
+Question 21: Which of the following commands will return only lines that begin with test?
+
+A- grep '$test' file.txt
+B- grep '^test' file.txt
+C- grep '*test' file.txt
+D- grep '[test]' file.txt
+
+_____________THE CORRECT ANSWER IS (B)
+
+Question 22: Which of the following lines would be returned by the grep 'b[oe]t' file.txt command?
+
+A- boet
+B- boot
+C- bet
+D- beet
+
+_______________THE CORRECT ANSWER IS (C)
+
+Question 23: Which of the following commands will not shutdown the system immediately?
+
+A- shutdown now
+B- shutdown +0
+C- shutdown now 'Goodbye World!'
+D- shutdown
+
+_______________THE CORRECT ANSWER IS (D)
+
+Question 24: Which of the following commands will display every process?
+
+A- ps
+B- ps -a
+C- ps --all
+D- ps -e
+
+______________THE CORRECT ANSWER IS (D)
+
+Question 25: The ps command requires administrative access.
+True or False?
+
+A- True
+B- False
+
+______________THE CORRECT ANSWER IS (B)
+
+Question 26: Which of the following commands will update all packages?
+
+A- apt-get update
+B- apt-get search
+C- apt-get upgrade
+D- apt-get install
+
+________________THE CORRECT ANSWER IS (C)
+
+Question 27: Which of the following will delete all of a package's files?
+
+A- apt-get purge
+B- apt-get remove
+C- apt-get delete
+D- apt-get trash
+
+________________THE CORRECT ANSWER IS (A)
+
+Question 28: Users can update their own passwords.
+True or False?
+
+A-True
+B- False
+
+_______________THE CORRECT ANSWER IS (A)
+
+Question 29: The root user can change the password of any user.
+True or False?
+
+A- True
+B- False
+
+_______________THE CORRECT ANSWER IS (A)
+
+Question 30: Which of the following commands will display the last five lines of a file called file1.txt?
+(choose two) ?
+
+A- tail file1.txt
+B- tail -n 5 file1.txt
+C- tail -5 file1.txt
+D- head -n 5 file1.txt
+
+__________________THE CORRECT ANSWER ARE (B AND C)
+
+
+FIRST ATTEMPT I REACH 63% WITH 19 QUESTIONS RIGHT AND 11 QUESTIONS WRONG
+
+SECOND ATTEMPT I REACH 93% WITH 28 QUESTIONS RIGHT AND 2 QUESTIONS WRONG
+
